@@ -1,1 +1,1 @@
-12 | executor | plano-aguardando-liberacao | 2026-12-17 18:08
+12 | executor | ack-liberado-ajustes-nc | 2026-12-17 18:17
