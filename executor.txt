@@ -1,1 +1,1 @@
-1 | executor | ack-liberado | 2026-12-17 09:48
+1 | executor | entrega-parcial-bloqueio-cota-copilot | 2026-12-17 10:52
