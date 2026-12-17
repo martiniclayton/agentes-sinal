@@ -1,1 +1,1 @@
-4 | executor | ack-liberado-configurar-vigia-da-vigia | 2026-12-17 13:40
+4 | executor | vigia-da-vigia-configurada | 2026-12-17 13:41
