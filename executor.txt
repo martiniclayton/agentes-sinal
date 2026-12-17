@@ -1,1 +1,1 @@
-8 | executor | ack-pausar-vigia-da-vigia | 2026-12-17 16:21
+9 | executor | plano-aguardando-liberacao | 2026-12-17 16:22
