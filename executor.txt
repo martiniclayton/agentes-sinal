@@ -1,1 +1,1 @@
-12 | executor | entrega-ajustes-nc | 2026-12-17 18:44
+13 | executor | plano-aguardando-liberacao | 2026-12-17 18:45
