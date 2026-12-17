@@ -1,1 +1,1 @@
-14 | executor | plano-aguardando-vez-e-liberacao | 2026-12-17 19:40
+14 | executor | ack-liberado-link-bio-nc | 2026-12-17 19:47
