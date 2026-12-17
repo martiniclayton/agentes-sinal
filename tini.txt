@@ -1,1 +1,1 @@
-3 | tini | configurar-vigia-da-vigia | 2026-12-17 13:06
+4 | tini | issue-10 | liberado-configurar-vigia-da-vigia | 2026-12-17 13:37
