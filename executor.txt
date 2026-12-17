@@ -1,1 +1,1 @@
-1 | executor | entrega-parcial-bloqueio-cota-copilot | 2026-12-17 10:52
+2 | executor | ack-ping-teste | 2026-12-17 12:16
